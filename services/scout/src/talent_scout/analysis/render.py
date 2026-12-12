@@ -46,9 +46,8 @@ def markdown(brief: Brief):
     lines.extend(f"- {note}" for note in brief.run_notes)
     lines.extend(["", "## Sources", ""])
     for source in brief.sources:
-        lines.append(
-            f"- {source['id']} · {source['title']} · {source['company']} · {source['url']}"
-        )
+        label = f"- {source['id']} · {source['title']} · {source['company']}"
+        lines.append(f"{label} · {source['url']}" if source["url"] else label)
     return "\n".join(lines) + "\n"
 
 

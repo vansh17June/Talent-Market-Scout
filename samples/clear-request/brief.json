@@ -1,0 +1,309 @@
+{
+  "summary": [
+    "The search found 12 matching listings for Bangalore.",
+    "Review the evidence and coverage before setting a hiring budget."
+  ],
+  "suggested_title": "Data Analyst",
+  "outlook": "Competitive",
+  "reason": "Provisional planning assumption. Evidence is insufficient to classify competition.",
+  "location": "Bangalore",
+  "insights": [
+    {
+      "topic": "Demand",
+      "text": "12 relevant listings, including 7 from the last seven days.",
+      "count": 12,
+      "confidence": "Medium",
+      "evidence_ids": [
+        "example-1",
+        "example-2",
+        "example-3",
+        "example-4",
+        "example-5",
+        "example-6",
+        "example-7",
+        "example-8",
+        "example-9",
+        "example-10",
+        "example-11",
+        "example-12"
+      ]
+    },
+    {
+      "topic": "Pay",
+      "text": "Annual median of INR 1,040,000.",
+      "count": 9,
+      "confidence": "Medium",
+      "evidence_ids": [
+        "example-2",
+        "example-3",
+        "example-4",
+        "example-6",
+        "example-7",
+        "example-8",
+        "example-10",
+        "example-11",
+        "example-12"
+      ]
+    },
+    {
+      "topic": "Skill",
+      "text": "Python appears in 12 listings.",
+      "count": 12,
+      "confidence": "Medium",
+      "evidence_ids": [
+        "example-1",
+        "example-10",
+        "example-11",
+        "example-12",
+        "example-2",
+        "example-3",
+        "example-4",
+        "example-5",
+        "example-6",
+        "example-7",
+        "example-8",
+        "example-9"
+      ]
+    },
+    {
+      "topic": "Skill",
+      "text": "SQL appears in 12 listings.",
+      "count": 12,
+      "confidence": "Medium",
+      "evidence_ids": [
+        "example-1",
+        "example-10",
+        "example-11",
+        "example-12",
+        "example-2",
+        "example-3",
+        "example-4",
+        "example-5",
+        "example-6",
+        "example-7",
+        "example-8",
+        "example-9"
+      ]
+    },
+    {
+      "topic": "Skill",
+      "text": "Tableau appears in 8 listings.",
+      "count": 8,
+      "confidence": "Medium",
+      "evidence_ids": [
+        "example-11",
+        "example-12",
+        "example-2",
+        "example-3",
+        "example-5",
+        "example-6",
+        "example-8",
+        "example-9"
+      ]
+    },
+    {
+      "topic": "Skill",
+      "text": "Excel appears in 4 listings.",
+      "count": 4,
+      "confidence": "Low",
+      "evidence_ids": [
+        "example-12",
+        "example-3",
+        "example-6",
+        "example-9"
+      ]
+    }
+  ],
+  "salary_band": [
+    920000.0,
+    1160000.0
+  ],
+  "top_skills": [
+    "Python",
+    "SQL",
+    "Tableau",
+    "Excel"
+  ],
+  "currency": "INR",
+  "metrics": {
+    "median": 1040000.0,
+    "skills": {
+      "SQL": 12,
+      "Excel": 4,
+      "Python": 12,
+      "Tableau": 8
+    },
+    "postings": 12,
+    "disclosed": 9,
+    "employers": {
+      "Example employer 1": 3,
+      "Example employer 2": 3,
+      "Example employer 3": 2,
+      "Example employer 4": 2,
+      "Example employer 5": 2
+    },
+    "middle_50": [
+      920000.0,
+      1160000.0
+    ],
+    "recent_7d": 7,
+    "salary_count": 9,
+    "disclosure_pct": 75.0,
+    "skills_analyzed": 12
+  },
+  "run_notes": [
+    "Synthetic example for workflow testing. All companies and pay are fictional.",
+    "Limited sample. Treat conclusions as tentative.",
+    "Approved titles: Data Analyst. Location: Bangalore, IN.",
+    "Analysed 12 unique listings. Skills processed for 12.",
+    "Pay uses annual range midpoints or available endpoints. Hourly pay assumes 2,080 hours per year. Predicted pay excluded.",
+    "Demand reflects sampled jobs. Candidate availability is unknown."
+  ],
+  "sources": [
+    {
+      "id": "example-1",
+      "max": "",
+      "min": "",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-13",
+      "company": "Example employer 1",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-2",
+      "max": "840000.0",
+      "min": "840000.0",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-12",
+      "company": "Example employer 2",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-3",
+      "max": "880000.0000000001",
+      "min": "880000.0000000001",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-11",
+      "company": "Example employer 3",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-4",
+      "max": "919999.9999999999",
+      "min": "919999.9999999999",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-10",
+      "company": "Example employer 4",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-5",
+      "max": "",
+      "min": "",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-09",
+      "company": "Example employer 5",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-6",
+      "max": "1000000.0",
+      "min": "1000000.0",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-08",
+      "company": "Example employer 1",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-7",
+      "max": "1040000.0",
+      "min": "1040000.0",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-07",
+      "company": "Example employer 2",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-8",
+      "max": "1080000.0",
+      "min": "1080000.0",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-06",
+      "company": "Example employer 3",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-9",
+      "max": "",
+      "min": "",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-05",
+      "company": "Example employer 4",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-10",
+      "max": "1160000.0",
+      "min": "1160000.0",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-04",
+      "company": "Example employer 5",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-11",
+      "max": "1200000.0",
+      "min": "1200000.0",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-03",
+      "company": "Example employer 1",
+      "currency": "INR",
+      "location": "Bangalore"
+    },
+    {
+      "id": "example-12",
+      "max": "1240000.0",
+      "min": "1240000.0",
+      "url": "",
+      "title": "Data Analyst",
+      "period": "year",
+      "posted": "2026-12-02",
+      "company": "Example employer 2",
+      "currency": "INR",
+      "location": "Bangalore"
+    }
+  ],
+  "demo": true
+}
